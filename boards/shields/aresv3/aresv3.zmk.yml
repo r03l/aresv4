@@ -1,0 +1,8 @@
+file_format: "1"
+id: aresv3
+name: AresV3
+type: shield
+url: https://github.com/r03l/aresv3/
+requires: [nice_nano]
+features:
+  - keys

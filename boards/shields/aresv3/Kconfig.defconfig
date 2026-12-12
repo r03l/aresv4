@@ -1,0 +1,10 @@
+if SHIELD_ARESV3
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "Ares V3"
+
+config ZMK_SLEEP
+    default y
+
+endif
