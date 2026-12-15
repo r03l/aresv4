@@ -1,2 +1,0 @@
-config SHIELD_ARESV3
-    def_bool $(shields_list_contains,aresv3)
