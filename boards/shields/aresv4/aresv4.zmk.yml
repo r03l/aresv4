@@ -3,6 +3,6 @@ id: aresv4
 name: AresV4
 type: shield
 url: https://github.com/r03l/aresv4/
-requires: [nice_nano]
+requires: [seeed_xiao]
 features:
   - keys
