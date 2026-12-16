@@ -31,7 +31,7 @@
                         &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &kp EQUAL
                         &kp BSLH        &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans
                         &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans
-                        &trans          &trans          &trans          &trans          &trans                          &trans                          &kp HOME        &kp PG_DOWN     &kp PG_UP       &kp END
+                        &trans          &trans          &trans          &trans          &trans                          &trans                          &kp HOME        &kp PG_DN       &kp PG_UP       &kp END
                 >;
         };
 
